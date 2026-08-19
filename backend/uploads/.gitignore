@@ -1,0 +1,7 @@
+# This file keeps the uploads directory in the repository
+# but prevents uploaded files from being committed
+
+# Ignore all files in this directory
+*
+# Except this gitignore file
+!.gitignore
