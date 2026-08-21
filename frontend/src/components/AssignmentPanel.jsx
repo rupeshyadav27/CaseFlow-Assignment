@@ -32,7 +32,7 @@ export default function AssignmentPanel({ caseId, onAssigned }) {
     }
   }
 
-  return <div className="action-panel assignment-panel">
+  return <div className="action-panel assignment-panel" id="assignment">
     <div><span className="eyebrow">Manager action</span><h2>Assign case</h2><p className="muted">Choose an active Agent to start the review.</p></div>
     <form className="inline-form" onSubmit={assignCase}>
       <select value={agentId} onChange={(event) => setAgentId(event.target.value)} disabled={loading || saving} required>
